@@ -1,0 +1,6 @@
+<!-- public/images/gallery-1.svg -->
+<svg width="100%" height="100%" viewBox="0 0 200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="150" fill="#E5E7EB"/>
+<path d="M50 75L100 25L150 75L100 125L50 75Z" fill="#F59E0B"/>
+<circle cx="100" cy="75" r="20" fill="#3B82F6"/>
+</svg>
